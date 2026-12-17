@@ -1,3 +1,5 @@
+> **已并入 [pykit](https://github.com/JAKE1266/pykit)，请使用 pykit passgen** — 本仓库保留为历史参考。
+
 # passgen
 
 零依赖的密码/口令短语生成命令行工具:操作系统熵源(`random.SystemRandom`,与 `secrets` 同级)、字符类保证、内嵌 256 词表 Diceware 式口令短语、熵估算。密码走 stdout、统计走 stderr,可安全管道。只依赖 Python 标准库。
